@@ -1,0 +1,122 @@
+Build a modern, high-conversion SMM reseller website called “SocialPulseHub” using the domain:
+
+https://socialpulsehub.social
+
+Goal:
+Create a beautiful, premium-level SMM panel interface that is beginner-friendly and looks more like a SaaS product than a typical SMM panel. The site must be SEO-friendly, extremely clean, and feel trustworthy. Later I will integrate the JustAnotherPanel (JAP) API, so structure everything cleanly for API integration.
+
+Tech Stack:
+- Next.js (latest, App Router)
+- TypeScript
+- Tailwind CSS
+- shadcn/ui components
+- Framer Motion animations
+- Clean folder structure with reusable components
+- SEO optimized (metadata, OG tags, structured headings)
+
+Brand Guidelines:
+- Use a premium modern color palette:
+  Primary: #4F46E5 (Indigo)
+  Accent: #FACC15 (Gold)
+  Dark Text: #111827
+  Light Background: #F9FAFB
+  Card Background: #FFFFFF
+  Success: #10B981
+  Warning: #F59E0B
+  Error: #EF4444
+
+- Rounded cards, soft shadows, slight gradients, elegant animations.
+
+Pages Needed:
+
+1) Landing Page "/"
+   Sections:
+   - Hero:
+     Headline: “Grow Your Social Presence Instantly.”
+     Subheadline: “Affordable, fast and reliable social media engagement for creators, brands and agencies. Powered by the world’s leading SMM networks.”
+     CTA buttons: “Get Started” → /auth/signup and “View Services”
+     Add soft gradient background and Framer Motion animations.
+
+   - Social Proof Stats:
+     Example: “10,000+ orders processed”, “99% uptime”, “Fast delivery speeds”
+
+   - How It Works:
+     4-step process:
+     1. Create an account
+     2. Add funds
+     3. Select service
+     4. We deliver instantly
+
+   - Supported Platforms Section:
+     Grid of platforms (YouTube, Instagram, TikTok, Facebook, Telegram, X/Twitter). Use modern icons.
+
+   - Popular Services:
+     Show 6 sample services from mock data with “From $x.xx per 1000”.
+
+   - Why Choose Us:
+     Bullet points: 
+     “Best rates”, “Instant delivery”, “Smart dashboard”, “24/7 support”.
+
+   - Testimonials Section (3–4 cards).
+
+   - FAQ Section (8 questions).
+
+   - Footer:
+     Basic links: Home, Services, FAQ, Contact, Sign Up, Login.
+
+2) Authentication Pages:
+   - /auth/signup (name, email, password, confirm password)
+   - /auth/signin (email, password)
+   - /auth/forgot-password
+   Implement mock localAuth using localStorage or client-side state. 
+   After login → redirect to /dashboard.
+
+3) Dashboard (authenticated only):
+   - Global dashboard layout with sidebar or top navigation
+   - Sections:
+     /dashboard
+       - Show balance, total orders, active orders
+       - Recent orders table
+     /dashboard/services
+       - List of mock services (category, name, price per 1k, min, max)
+       - “Order Now” button
+     /dashboard/new-order
+       - Dropdown of services
+       - Link input
+       - Quantity input
+       - Auto price calculation based on rate/1000
+       - On submit → success toast + store in mock order list
+     /dashboard/orders
+       - Table with filters (Pending / Processing / Completed)
+     /dashboard/add-funds
+       - Payment methods (mock)
+       - Button “Add $50 demo balance”
+     /dashboard/settings
+       - Name, email, currency, timezone
+
+4) Include:
+   - Reusable card + button components using shadcn/ui
+   - Smooth animations on cards and sections via Framer Motion
+   - SEO metadata:
+     Title: “SocialPulseHub – Your #1 Social Media Growth Platform”
+     Description: “Instant, affordable and reliable social media engagement services for YouTube, Instagram, TikTok, Facebook and more.”
+     Add OG image placeholder and favicon.
+
+5) File Structure:
+   - app/
+   - app/(public) pages like landing + auth
+   - app/(dashboard)/ for user dashboard
+   - components/ui for shadcn components
+   - components/shared like Navbar, Footer, Hero, SectionWrapper, Stats, Testimonials
+   - lib/data/services.ts for mock services
+   - lib/data/orders.ts for mock orders
+   - lib/utils for helper functions
+   - store/ for auth and state management
+
+6) Quality:
+   - Fully responsive (beautiful on mobile)
+   - Clean animations
+   - Looks like a real SaaS startup product
+   - Keep code organized so I can easily connect API later (JAP API integration)
+
+Please generate full working frontend code and structure.
